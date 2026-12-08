@@ -30,7 +30,7 @@ class RegistrationSimulation extends PerformanceTestRunner {
     println("Clearing existing pending registrations from the database")
     clearAll(deletePendingRegistrationUrl)
     generatePendingClients(
-      s"$netpRegistrationBaseUrl/pay-clients-vat-on-eu-sales/register-new-ioss-client/test-only/create-pending-registrations/IN9001234567/1000"
+      s"$netpRegistrationBaseUrl/pay-clients-vat-on-eu-sales/register-new-ioss-client/test-only/create-pending-registrations/IN9001234567/200"
     )
   }
 
