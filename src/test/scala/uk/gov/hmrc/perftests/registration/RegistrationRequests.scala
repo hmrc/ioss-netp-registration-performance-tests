@@ -764,7 +764,7 @@ object RegistrationRequests extends ServicesConfiguration {
       .get(s"$dashboardBaseUrl$dashboardRoute/client-awaiting-activation")
       .header("Cookie", "mdtp=#{mdtpCookie}")
       .check(status.in(200))
-      .check(css("table tr:nth-child(#{randomInt(1,1000)}) td a", "id").saveAs("clientJourneyId"))
+      .check(css("table tr:nth-child(#{randomInt(1,200)}) td a", "id").saveAs("clientJourneyId"))
 
   def getClientNotActivated =
     http("Get Client not Activated")
